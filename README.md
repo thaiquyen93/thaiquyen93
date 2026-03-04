@@ -1,4 +1,4 @@
-<h1 align="center">👋 Xin chào, Tôi là <span style="color:#007acc">Lô Thái Quyền</span> (thaiquyen93)</h1>
+<h1 align="center">👋 Hi guys, I am <span style="color:#007acc">Lô Thái Quyền</span> (thaiquyen93)</h1>
 <p align="center">
   <em> Developer | Business Analysis | UI/UX Designer | Problem Solver</em>
 </p>
