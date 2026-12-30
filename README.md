@@ -1,116 +1,251 @@
-<h1 align="center">👋 Hi guys, I am <span style="color:#007acc">Lô Thái Quyền</span> (thaiquyen93)</h1>
+<h1 align="center">👋 Hi, I'm Lô Thái Quyền</h1>
+
+<h3 align="center">
+  Software Engineer | Business Analyst
+</h3>
+
 <p align="center">
-  <em> Developer | Business Analysis | UI/UX Designer | Problem Solver</em>
+  Turning business requirements into scalable software solutions.
 </p>
 
-<div align="center" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
-  <a href="#" title="Full Stack Developer">
-    <img alt="Full Stack Developer"
-         src="https://img.shields.io/badge/Full%20Stack%20Developer-06B6D4?style=for-the-badge&logo=stackshare&logoColor=FFFFFF&labelColor=0F172A">
-  </a>
-  <a href="#" title="Game Developer">
-    <img alt="Game Developer"
-         src="https://img.shields.io/badge/Game%20Developer-06B6D4?style=for-the-badge&logo=unity&logoColor=FFFFFF&labelColor=0F172A">
-  </a>
-  <a href="#" title="Python Specialist">
-    <img alt="Python Specialist"
-         src="https://img.shields.io/badge/Python%20Specialist-06B6D4?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=0F172A">
-  </a>
-  <a href="#" title="UI/UX Designer">
-    <img alt="UI/UX Designer"
-         src="https://img.shields.io/badge/UI%2FUX%20Designer-06B6D4?style=for-the-badge&logo=figma&logoColor=FFFFFF&labelColor=0F172A">
-  </a>
-  <a href="#" title="Problem Solver">
-    <img alt="Problem Solver"
-         src="https://img.shields.io/badge/Problem%20Solver-06B6D4?style=for-the-badge&logo=codeforces&logoColor=FFFFFF&labelColor=0F172A">
-  </a>
-</div>
-
-
-
-## 📋 Thông tin cá nhân
-- 👤 **Tên:** Lô Thái Quyền
-- 💼 **Vị trí:** Intern Developer, UI/UX Designer  
-- 🏠 **Địa chỉ:** Ho Chi Minh City, Vietnam  
-- 🎓 **Học vấn:** FPT University - Computer Science  
-- 🏆 **Kinh nghiệm:** 1+ năm phát triển phần mềm  
-- 🎯 **Mục tiêu:** Full Stack Development & Busines Analysis
-
----
-
-## 🌐 Liên hệ & Mạng xã hội
 <p align="center">
-  <a href="mailto:quyenlothai@gmail.com" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Gmail-quyenlothai%40gmail.com-06B6D4?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=0F172A" alt="Gmail: quyenlothai@gmail.com">
-  </a>
-  <a href="https://www.facebook.com/thaiquyen0903" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/Facebook-thaiquyen0903-06B6D4?style=for-the-badge&logo=facebook&logoColor=FFFFFF&labelColor=0F172A" alt="Facebook: thaiquyen0903">
-  </a>
-  <a href="https://github.com/thaiquyen93" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/GitHub-thaiquyen93-06B6D4?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=0F172A" alt="GitHub: thaiquyen93">
-  </a>
-</p>
-
-
----
-
-## 🛠️ Kỹ năng & Công nghệ
-
-### 🔹 Web Development
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** Python (Django/FastAPI), Node.js (Express/NestJS), Java (Spring Boot), C/C++  
-- **Khác:** REST API, GraphQL, Database Design (MySQL, MongoDB, PostgreSQL)
-
-### 🔹 Mobile Development
-- **Android (APK):** Java, Kotlin, APK Reverse Engineering, Smali  
-- **iOS:** Swift, Objective-C, IPA Reverse Engineering, Xcode, Cocoapods  
-- **Cross-platform:** React Native, Flutter  
-
-### 🔹 System & Kernel
-- **System Programming:** C/C++, Assembly  
-- **Kernel Development:** Linux Kernel Modules, Hooking, Syscalls  
-- **Reverse Engineering:** IDA, Ghidra, OllyDbg  
-
-### 🔹 DevOps & Cloud
-- **Tools:** Git, Docker, Kubernetes  
-- **CI/CD:** GitHub Actions, Jenkins  
-- **Cloud:** AWS, GCP, Cloudflare (CDN, WAF, SSL, Bot Management)  
-
----
-
-### 📌 Core Technologies (Quick View)
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,cpp,swift,kotlin,flutter,unity,unreal,linux,docker,kubernetes,git,figma" />
+  <img src="https://img.shields.io/badge/Software%20Engineer-007ACC?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Business%20Analysis-0A66C2?style=for-the-badge&logo=miro&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Full%20Stack%20Development-06B6D4?style=for-the-badge&logo=stackshare&logoColor=white"/>
 </p>
 
 ---
 
-## 💳 Phương thức thanh toán
+## 🚀 About Me
 
-### 🏦 MBBANK  
-- **Chủ tài khoản:** LO THAI QUYEN 
-- **Số tài khoản:** `1909032006`  
-- **Chi nhánh:** PGD QUY CHAU  
+I'm a second-year Management Information Systems student at
+FPT University, with a strong interest in Software Engineering
+and Business Analysis.
 
----
+I enjoy understanding real-world business problems, analyzing
+requirements, designing system architectures, and building
+software solutions that create practical value.
 
-## 📊 Thống kê GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thaiquyen93&show_icons=true&theme=radical" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiquyen93&layout=compact&theme=radical" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=thaiquyen93&theme=radical&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=thaiquyen93&theme=radical&row=1&column=6&margin-w=10&margin-h=10" />
-</p>
+- 🎓 Management Information Systems — FPT University
+- 📍 Ho Chi Minh City, Vietnam
+- 💻 Focus: Java Backend & Full-Stack Development
+- 📊 Interested in Business Analysis and System Design
+- 🏆 100% Full Scholarship at FPT University
+- 🥉 Promising Award — FPT Hackathon 2025
+- 🌱 Currently exploring Software Architecture, DevOps & Cloud
 
 ---
 
-<p align="center">⭐ <b>Hãy kết nối và hợp tác cùng mình!</b> ⭐</p>
+## 🎯 Career Goals
 
+- Become a Software Engineer with strong system design skills.
+- Develop Business Analysis skills to bridge business needs
+  and technical implementation.
+- Build scalable, maintainable, and user-centered applications.
+- Long-term goal: Lead technology projects and develop
+  innovative software products.
+
+---
+
+## 🧠 Business Analysis Skills
+
+- Business Requirement Analysis
+- Stakeholder & User Requirement Analysis
+- Business Process Modeling
+- Functional & Non-functional Requirements
+- Use Case & User Story Modeling
+- SRS & SDS Documentation
+- Database Design & Normalization
+- System Analysis & Solution Design
+- Agile/Scrum Methodologies
+- UI/UX Prototyping
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,sql,html,css"/>
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs"/>
+</p>
+
+- Spring Boot, Spring Security, Spring Data JPA
+- RESTful APIs, JWT Authentication, RBAC
+- Microservices & API Gateway
+- FastAPI
+
+### 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,figma"/>
+</p>
+
+- React, Next.js, TypeScript
+- Tailwind CSS
+- Responsive Web Design
+- UI/UX Prototyping
+
+### 🗄️ Database & Messaging
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,rabbitmq,kafka"/>
+</p>
+
+- PostgreSQL, MySQL, SQL Server
+- Supabase
+- Database Modeling & 3NF Normalization
+- RabbitMQ, Apache Kafka
+
+### ☁️ DevOps & Cloud
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,terraform,ansible,linux,git,github"/>
+</p>
+
+- Docker & Kubernetes
+- Jenkins, GitHub Actions, ArgoCD
+- AWS EC2
+- Terraform & Ansible
+- CI/CD & GitOps
+
+### 🧪 Testing & Quality Assurance
+
+- JUnit 5, MockMvc
+- Vitest
+- API & Integration Testing
+- SonarQube
+- Postman & Swagger
+
+---
+
+## 📂 Featured Projects
+
+### 🌱 Farmely — Smart Agriculture Platform
+
+A smart agriculture platform that enables customers to
+rent cultivation areas and manage farming activities.
+
+**Role:** Software Engineer & Business Analyst
+
+**Technologies:** Java 21, Spring Boot, React, PostgreSQL,
+Docker, RabbitMQ, FastAPI
+
+**Key Contributions:**
+
+- Analyzed business requirements and modeled domain workflows.
+- Designed SRS, SDS and normalized database structures.
+- Developed microservices and role-based access control.
+- Implemented reservation, payment and cultivation workflows.
+- Built role-specific dashboards and integrated AI assistance.
+
+[Source Code](https://github.com/)
+
+---
+
+### 🤟 CHAM — Vietnamese Sign Language Platform
+
+An accessible learning platform supporting Vietnamese
+sign language education and community interaction.
+
+**Role:** Full-Stack Developer
+
+**Technologies:** Next.js, TypeScript, Supabase, Gemini AI
+
+**Key Contributions:**
+
+- Designed an interactive sign language dictionary.
+- Integrated AI-powered contextual explanations.
+- Implemented authentication and secure media storage.
+- Developed community forums and moderation features.
+
+[Source Code](https://github.com/rainy2309/chamngonngu)
+
+---
+
+### 🏢 HATI LIVING — Property & Workforce Management
+
+An internal management platform for property operations,
+staff management and commission tracking.
+
+**Role:** Software Engineer & Business Analyst
+
+**Technologies:** React, Spring Boot, PostgreSQL, Supabase
+
+**Key Contributions:**
+
+- Analyzed internal business processes.
+- Designed relational database schemas.
+- Modeled commission and staff management workflows.
+- Implemented role-based access and operational dashboards.
+
+---
+
+### 🛒 E-commerce Microservices Platform
+
+A cloud-native e-commerce platform with automated
+deployment and infrastructure provisioning.
+
+**Role:** Backend & DevOps Engineer
+
+**Technologies:** Java, Spring Boot, Kubernetes,
+Jenkins, AWS, Terraform, Ansible
+
+**Key Contributions:**
+
+- Developed authentication, product and cart services.
+- Designed API Gateway and microservices architecture.
+- Automated CI/CD pipelines with Jenkins.
+- Provisioned cloud infrastructure using Terraform.
+- Implemented GitOps deployment with ArgoCD.
+
+---
+
+## 🏆 Achievements
+
+- 🎓 **100% Full Scholarship** — FPT University
+- 🥉 **Promising Award** — FPT Hackathon 2025
+- 📜 Object-Oriented Programming in Java Specialization
+- 📜 Software Development Lifecycle Specialization
+- 📜 Information Systems Specialization
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=thaiquyen93&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiquyen93&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=thaiquyen93&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="mailto:quyenlothai@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/thaiquyen93/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/thaiquyen93">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Analyze the problem. Design the solution. Build the product.</i>
+</p>
